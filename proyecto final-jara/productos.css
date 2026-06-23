@@ -1,0 +1,8 @@
+/* Fondo y tamaño del body */
+body { background-color: #ec0000; font-size: 16px; }
+/* Botón con efecto hover */
+button:hover {
+  background: var(--green);
+  transform: scale(1.08);
+}
+

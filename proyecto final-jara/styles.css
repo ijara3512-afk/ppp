@@ -1,0 +1,14 @@
+font-size
+h1 { color: #59bbe2; }
+h2 {color: #db1212;}
+/* Fondo y tamaño del body */
+body { background-color: #65d0eb; font-size: 18px; }
+
+a:hover {
+    color: rgb(204, 4, 21);
+  transform: scale(1.08);
+}
+a:active {
+  transform: scale(0.94);
+  background: color rgb rgb(255, 8, 0)
+}
